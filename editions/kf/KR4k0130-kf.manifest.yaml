@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR4k0130/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0130/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0130_000-kf.yaml, hash: 'sha256:1851751c819d4c085efdf1e9891b52562a56b80c41e41b425a869b5512b14aca'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0130_000-kf.markers.yaml, hash: 'sha256:3784631ce473ece33dc42371020e3321e49fb4f010afa2c4e226e7ced6ba07c8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0130_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 41898
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 恨海
+  identifiers:
+    krp: KR4k0130
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0130.xml
+  edition:
+    short: kf
+hash: sha256:52a2c348b7c376cbd7692b40e7eca4afc365d12702e23f33339e56ccca7b431c
